@@ -1,0 +1,6 @@
+conda activate cpr 
+cd ../../data2/rini/SFDA_VKK/
+python3 generate_pseudo.py  # original code to generate pseudo labels 
+python3 g_exp.py # To generate the cams specific to cup and disc; #------# facing gpu constraints
+
+python3 generate_pseudo________________.py   # Code has both cam and generate_pseudo ::::: Multiplication of cam with features. 
